@@ -1,0 +1,116 @@
+.message-input {
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.95);
+  border-top: 2px solid rgba(102, 126, 234, 0.2);
+  box-shadow: 0 -4px 12px rgba(102, 126, 234, 0.1);
+}
+
+.input-wrapper {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.message-textarea {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #e5e5ea;
+  border-radius: 24px;
+  font-size: 15px;
+  font-family: inherit;
+  resize: none;
+  max-height: 100px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.message-textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  background: white;
+}
+
+.input-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f0f0f0;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #667eea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.input-btn:hover:not(:disabled) {
+  background: #667eea;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.input-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.image-btn {
+  background: #e3f2fd;
+  color: #2196f3;
+}
+
+.image-btn:hover:not(:disabled) {
+  background: #2196f3;
+  color: white;
+}
+
+.send-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.send-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5568d3 0%, #653a91 100%);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+.voice-btn {
+  background: #fce4ec;
+  color: #e91e63;
+}
+
+.voice-btn:hover:not(:disabled) {
+  background: #e91e63;
+  color: white;
+}
+
+.voice-btn.recording {
+  background: #f44336;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(244, 67, 54, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .message-textarea {
+    font-size: 16px;
+  }
+
+  .input-btn {
+    width: 36px;
+    height: 36px;
+  }
+}
